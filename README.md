@@ -10,6 +10,7 @@ I build data-driven solutions for practical problems, with a background in retai
 
 | Project | What to look at |
 |---|---|
+| [Retail Demand Forecasting Lab](https://github.com/faridmousazadeh/retail-demand-forecasting-lab) | Independent AI-assisted ML engineering demo: real historical data, time-based evaluation, browser inference, FastAPI, drift diagnostics and automated tests. |
 | [SmartDrive — NYC taxi pickup forecasting](https://github.com/faridmousazadeh/syracuse-applied-data-science-portfolio/tree/main/IST707/smartdrive) | XGBoost and Random Forest, chronological evaluation, lag features and SHAP. |
 | [Applied ML case studies](https://github.com/faridmousazadeh/syracuse-applied-data-science-portfolio/tree/main/IST707/case_studies) | Imbalanced classification, threshold tuning, word-embedding clustering and CIFAR-10 neural network experiments. |
 | [SQL analytics and business queries](https://github.com/faridmousazadeh/sql-analytics-business-queries) | SQL Server reporting, joins, CTEs, window functions and marketplace analytics. |
@@ -34,7 +35,7 @@ These are reported historical forecasting metrics, not real-time dispatch or pro
 
 ## Explore the full portfolio
 
-[**Applied Data Science Portfolio**](https://github.com/faridmousazadeh/syracuse-applied-data-science-portfolio) — public case studies and selected code, covering machine learning, R analytics, statistical reasoning and database engineering.
+[**Interactive Applied Data Science Portfolio**](https://faridmousazadeh.github.io/syracuse-applied-data-science-portfolio/) ([source](https://github.com/faridmousazadeh/syracuse-applied-data-science-portfolio)) — public case studies and selected code, covering machine learning, R analytics, statistical reasoning and database engineering.
 
 The portfolio distinguishes historical experimental results from new demonstration scripts and identifies limitations and reproducibility requirements. Private data and instructor materials are excluded.
 
